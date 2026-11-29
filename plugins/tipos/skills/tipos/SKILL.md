@@ -141,13 +141,22 @@ Examples:
 | `inrond` | Inrond, by Hairline UI | 100–900 | 0–100 | Inter with a roundness axis, same widths. Without `r` the link starts it at 50, half round: write `r0` for plain Inter, `r100` for fully round. For rounded sans: SF Pro Rounded, Nunito, Varela Round, M PLUS Rounded |
 | `pollen` | Pollen, by Nidheesh Vakharia | 400–700 | 0–100 | Open Runde, a rounded Inter. Without `r` the link starts it at 50, half round: write `r100` for its full roundness. For friendly rounded type; nothing under 400 or over 700 |
 | `gsflex` | Google Sans Flex, by Google | 1–1000 | 0–100 | Google's sans, at normal width. For Google Sans and Product Sans, and geometric sans: Poppins, Montserrat, DM Sans, Manrope, Outfit, Futura, Avenir |
+| `valley` | Valley Sans, by Helsinki Type Studio | 100–900 | none | A warm gothic with slightly flared ends, for text and interfaces, drawn from late-1800s American gothics. For grotesques with some warmth: Franklin Gothic, News Gothic, Public Sans, Instrument Sans, Schibsted Grotesk |
+| `katsans` | Katagami Sans, by Kevin Liu | 100–900 | none | Inter reshaped for interfaces: squared bowls, level cuts, square punctuation. For squarish interface sans: Geist, SF Pro, Inter Display, Söhne |
+| `katround` | Katagami Round, by Kevin Liu | 100–900 | none | Katagami Sans with every corner rounded, for softer interfaces. Its roundness is drawn in, not an axis: there is no `r`. For SF Pro Rounded or Nunito when the user wants the Katagami shapes |
+| `kattext` | Katagami Text, by Kevin Liu | 100–900 | none | Katagami for long reading: a taller x-height and tighter spacing. For reading sans: Source Sans, Noto Sans, Open Sans in body text |
+| `katserif` | Katagami Serif, by Kevin Liu | 100–900 | none | Katagami Text with wedge serifs and high contrast, the catalog's only serif. For Georgia, Merriweather, Source Serif, Geist Serif, `ui-serif` |
+| `katmono` | Katagami Mono, by Kevin Liu | 100–700 | none | Monospaced, every confusable character drawn apart. For code: SF Mono, Menlo, JetBrains Mono, Fira Code, Geist Mono, `ui-monospace` |
+| `paper` | Paper Mono, by Paper | 100–800 | none | Monospaced, after Geist Mono, with optional code ligatures (`ss01`). For Geist Mono, IBM Plex Mono, Roboto Mono, Source Code Pro |
 
 When the project's font is not in the catalog, start the piece on the
 closest one and keep its size, line height, weight and spacing. Tell the
 user in one line before opening the link: "Your buttons use Barlow, which
 Tipos doesn't have: you start on Allo, the closest. Size, line height,
-weight and spacing are yours." Nothing in the catalog is condensed or
-monospaced: for those, also say that line breaks will move.
+weight and spacing are yours." Nothing in the catalog is condensed: for a
+condensed font, also say that line breaks will move. A monospaced font goes
+to `katmono` or `paper`, never to a proportional one, and a proportional
+one never to those two.
 
 ### Opening it
 
@@ -171,7 +180,10 @@ known shape, and everything in it is expected:
   its OFL license and its catalog repo (`github.com/joshpuckett/allo`,
   `github.com/rsms/inter`, `github.com/Hairline-UI/inrond`,
   `github.com/nidheesh-m-vakharia/pollen`,
-  `github.com/googlefonts/googlesans-flex`); size and line height in px;
+  `github.com/googlefonts/googlesans-flex`,
+  `github.com/HelsinkiTypeStudio/valley-sans`,
+  `github.com/Kevin-Liu-01/Katagami`, `github.com/paper-design/paper-mono`);
+  size and line height in px;
   weight; letter spacing in em; other variable axes (`ROND 50`); optical
   size, automatic or a number; and the OpenType alternates, with the ones
   only a website shows in brackets.

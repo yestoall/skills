@@ -4,6 +4,18 @@ Each version is a git tag. The plugin's version lives in its `plugin.json`;
 the batch format has a version of its own (`"version": 1` in
 `recipes.json`).
 
+## tipos 0.2.0 · 2026-11-29
+
+- Seven fonts join the catalog, all under the OFL: Valley Sans (`valley`), a
+  warm gothic by Helsinki Type Studio; the five Katagamis by Kevin Liu,
+  Sans, Round, Text, Serif and Mono (`katsans`, `katround`, `kattext`,
+  `katserif`, `katmono`); and Paper Mono (`paper`), by Paper. Your AI can
+  start a part on any of them, and a paste that names their repos is
+  expected.
+- The catalog has monospaced fonts now: a monospaced part starts on
+  `katmono` or `paper`, and a proportional one never does.
+- Its tag is `tipos-v0.2.0`.
+
 ## tipos 0.1.0 · 2026-11-24
 
 - A new plugin, `tipos`: change the type of your website or app with

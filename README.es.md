@@ -208,7 +208,7 @@ agente** y se lo pegas. Tu IA la pone en tu código y pasa a la siguiente.
   distintos, tu IA te enseña dónde antes de unificarlas. Si un componente no
   deja pasar la clase, te pregunta primero.
 - **Las fuentes del catálogo de Tipos**, todas con licencia OFL: Allo, Inter,
-  Inrond, Pollen y Google Sans Flex. Si la tuya no está, empiezas por la más
+  Inrond, Pollen, Google Sans Flex, Valley Sans, las cinco de Katagami y Paper Mono. Si la tuya no está, empiezas por la más
   parecida, y tu IA te lo dice.
 
 ### Instalar

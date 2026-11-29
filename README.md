@@ -206,7 +206,7 @@ the next one.
   places, your AI shows you where before it unifies them. If a component
   doesn't let the class through, it asks you first.
 - **Fonts from the Tipos catalog**, all under the OFL: Allo, Inter, Inrond,
-  Pollen and Google Sans Flex. If your font isn't one of them, you start on the
+  Pollen, Google Sans Flex, Valley Sans, the five Katagamis and Paper Mono. If your font isn't one of them, you start on the
   closest one, and your AI tells you.
 
 ### Install
