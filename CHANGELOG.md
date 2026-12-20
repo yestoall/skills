@@ -4,6 +4,14 @@ Each version is a git tag. The plugin's version lives in its `plugin.json`;
 the batch format has a version of its own (`"version": 1` in
 `recipes.json`).
 
+## 0.13.1 · 2026-12-20
+
+- The validator knows `improves`, the field Nevera's **I cooked it** adds when
+  your AI improves one of your recipes: the id of that recipe. A batch with it
+  no longer gets a warning that Nevera ignores it. If it isn't text, the
+  warning says that Nevera adds the recipe as a new one. The batch stays at
+  `"version": 1`.
+
 ## tipos 0.2.0 · 2026-11-29
 
 - Seven fonts join the catalog, all under the OFL: Valley Sans (`valley`), a

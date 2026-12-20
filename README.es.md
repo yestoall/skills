@@ -6,7 +6,7 @@ yestoall. Un plugin para cada una: [Nevera](https://www.yestoall.com/nevera) y
 
 [Read it in English](README.md)
 
-Versión 0.13.0
+Versión 0.13.1
 
 ## nevera-recipes
 
@@ -166,6 +166,8 @@ Una receta puede tener varios tipos: `categories` los lleva todos, y `category`
 el primero, que es lo único que lee una Nevera anterior a los tipos de la 2.9.0.
 `subtitle` es opcional: una línea que dice qué es el plato cuando el nombre no
 lo cuenta, y `""` cuando sí. Una Nevera sin subtítulos lo ignora.
+`improves` lo escribe tu IA cuando mejoras una receta con **He cocinado** de
+Nevera: el id de la receta que mejora. No hace falta que lo escribas tú.
 
 Cualquier herramienta puede escribir un Lote. Comprueba el tuyo con el
 validador, que solo necesita Python 3.9 o más:

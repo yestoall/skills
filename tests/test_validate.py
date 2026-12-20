@@ -100,6 +100,17 @@ class EachRecipe(unittest.TestCase):
         self.assertEqual(bad.recipes, 1)
         self.assertTrue(any('"categories"' in w for w in bad.warnings))
 
+    def test_improves_is_known_and_a_bad_one_is_only_a_warning(self):
+        report = validate(make_zip({"recipes.json": batch(recipe(improves="a1b2c3"))}))
+        self.assertEqual(report.errors, [])
+        self.assertFalse(any("improves" in w for w in report.warnings))
+        for bad in (None, ["a1b2c3"], 3):
+            with self.subTest(repr(bad)):
+                report = validate(make_zip({"recipes.json": batch(recipe(improves=bad))}))
+                self.assertEqual(report.errors, [])
+                self.assertEqual(report.recipes, 1)
+                self.assertTrue(any('"improves"' in w and "new one" in w for w in report.warnings))
+
     def test_subtitle_is_optional_text_and_a_bad_one_is_only_a_warning(self):
         for good in (recipe(subtitle="con cebolla y jugosa por dentro"), recipe(subtitle="")):
             with self.subTest(repr(good["subtitle"])):

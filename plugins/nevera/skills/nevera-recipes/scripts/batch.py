@@ -60,7 +60,7 @@ STRING_FIELDS = (
     "sharedAt",
 )
 # these never drop a recipe: a bad value is just ignored
-FORGIVEN_FIELDS = ("photo", "photoUrl", "replaces", "categories", "subtitle")
+FORGIVEN_FIELDS = ("photo", "photoUrl", "replaces", "improves", "categories", "subtitle")
 OTHER_FIELDS = ("name", "id", "isRecipe", "favorite", "v", "ingredients", "preparationSteps")
 KNOWN_FIELDS = set(STRING_FIELDS + FORGIVEN_FIELDS + OTHER_FIELDS)
 # the snake_case of Nevera's old prompt, still read
@@ -206,6 +206,11 @@ def _validate_recipes(parsed, report: Report, photos: Optional[dict]) -> set:
         if "subtitle" in recipe and not isinstance(recipe["subtitle"], str):
             report.warnings.append(
                 f'{label}: "subtitle" must be text ("" when the name says it all): Nevera ignores it'
+            )
+        if "improves" in recipe and not isinstance(recipe["improves"], str):
+            report.warnings.append(
+                f'{label}: "improves" must be text (the id of the recipe it improves):'
+                " Nevera ignores it and adds the recipe as a new one"
             )
         unknown = sorted(set(recipe) - KNOWN_FIELDS - set(DIALECT))
         if unknown:

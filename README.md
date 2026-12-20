@@ -6,7 +6,7 @@ plugin each: [Nevera](https://www.yestoall.com/nevera) and
 
 [Léelo en español](README.es.md)
 
-Version 0.13.0
+Version 0.13.1
 
 ## nevera-recipes
 
@@ -163,6 +163,8 @@ A recipe can have several types: `categories` lists them all, and `category`
 keeps the first, which is all a Nevera older than 2.9.0's types update reads.
 `subtitle` is optional: one line saying what the dish is when the name doesn't,
 `""` when it does. A Nevera without subtitles ignores it.
+`improves` is what your AI writes when you improve a recipe with Nevera's **I cooked
+it**: the id of the recipe it improves. You don't write it yourself.
 
 Any tool can write a batch. Check yours with the validator, which needs only
 Python 3.9 or later:
